@@ -16,7 +16,7 @@
 
 </div>
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Rocket.png" width="30" height="30" /> About Me
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="30" height="30" /> About Me
 
 <div align="center">
 
@@ -114,11 +114,14 @@ fun_fact: "Code is law... until there's a bug 😄"
 
 ---
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Trophy.png" width="30" height="30" /> Trophies
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Activities/Trophy.png" width="30" height="30" /> Highlights
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=rahimira2&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
+![Ethereum](https://img.shields.io/badge/Building%20on-Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
+![Python](https://img.shields.io/badge/Written%20in-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Open Source](https://img.shields.io/badge/Open%20Source-Contributor-8B5CF6?style=flat-square&logo=github&logoColor=white)
+![Learning](https://img.shields.io/badge/Currently-Learning%20Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
 
 </div>
 
