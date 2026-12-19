@@ -48,16 +48,12 @@ fun_fact: "Code is law... until there's a bug 😄"
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahimira2&theme=tokyonight" alt="Profile Details" width="48%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahimira2&theme=tokyonight" alt="Stats" width="48%" />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rahimira2&theme=tokyonight" alt="Repos per Language" width="31.9%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rahimira2&theme=tokyonight" alt="Most Commit Language" width="31.9%" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rahimira2&theme=tokyonight" alt="Productive Time" width="31.9%" />
+<img height="140" src="https://github-readme-stats.vercel.app/api?username=rahimira2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahimira2&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&card_width=360" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=rahimira2&theme=tokyonight&hide_border=true&background=0D1117&fire=FF6D00&ring=A78BFA" alt="GitHub Streak" />
+<img height="150" src="https://streak-stats.demolab.com?user=rahimira2&theme=tokyonight&hide_border=true&background=0D1117&fire=FF6D00&ring=A78BFA&sideNums=A78BFA" alt="GitHub Streak" />
 
 </div>
 
