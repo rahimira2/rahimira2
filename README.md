@@ -63,6 +63,8 @@ fun_fact: "Code is law... until there's a bug 😄"
 
 <div align="center">
 
+<img src="https://ghchart.rshah.org/8B5CF6/rahimira2" width="98%" alt="GitHub Contribution Graph" />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahimira2/rahimira2/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahimira2/rahimira2/output/github-contribution-grid-snake.svg" />
