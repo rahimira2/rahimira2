@@ -71,16 +71,23 @@ I craft secure, transparent blockchain solutions with Python elegance. Always le
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rahimira2&show_icons=true&theme=dracula&hide_border=true&bg_color=1E1E1E&title_color=8B5CF6&icon_color=8B5CF6&text_color=FFFFFF" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahimira2&layout=compact&langs_count=6&theme=dracula&hide_border=true&bg_color=1E1E1E&title_color=8B5CF6&card_width=360&text_color=FFFFFF" />
-
-<br/>
-
+<!-- Streak first, then overall stats, then top languages -->
 <img height="150" src="https://streak-stats.demolab.com?user=rahimira2&theme=midnight-purple&hide_border=true&background=1E1E1E&fire=FF6D00&ring=8B5CF6&sideNums=8B5CF6" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rahimira2&show_icons=true&theme=dracula&hide_border=true&bg_color=1E1E1E&title_color=8B5CF6&icon_color=8B5CF6&text_color=FFFFFF" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahimira2&layout=compact&langs_count=6&theme=dracula&hide_border=true&bg_color=1E1E1E&title_color=8B5CF6&card_width=360&text_color=FFFFFF" />
 
 </div>
 
 <br/>
+
+<!-- Auto-update GitHub Vitals (runs daily at 5 UTC) -->
+<p align="center">
+<a href="https://github.com/rahimira2/.github/actions/update-readme-stats">
+<img src="https://github.com/rahimira2/actions/workflows/update-readme-stats.yml/badge.svg?branch=main&event=schedule" alt="Auto-update GitHub Vitals">
+</a>
+</p>
 
 ---
 
