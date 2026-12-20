@@ -30,16 +30,6 @@ fun_fact: "Code is law... until there's a bug 😄"
 
 ---
 
-## 🌍 Open Source
-
-I contribute to real-world open source projects to help fix bugs and improve DX for everyone.
-
-| Project | Contribution | Status |
-|---------|-------------|--------|
-| [**GitHub CLI — cli/cli**](https://github.com/cli/cli) | `gh pr merge --match-head-commit` — validates full 40-char SHA + clearer help | [PR #15397](https://github.com/cli/cli/pull/15397) |
-
----
-
 ## ⚙️ Tech Stack
 
 ### Languages
