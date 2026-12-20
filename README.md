@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20,24&height=210&section=header&text=Mahdi%20Rahimi&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Blockchain%20%26%20Python%20Developer&descSize=16&descAlignY=62&descAlign=center" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=soft&color=gradient&customColorList=6,11,20,24&height=210&section=header&text=Mahdi%20Rahimi&fontSize=42&fontColor=ffffff&animation=twinkling&desc=Blockchain%20%26amp%3B%20Python%20Developer&descSize=16&descAlignY=62&descAlign=center" width="100%" />
 
 <a href="https://github.com/rahimira2">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=560&lines=%F0%9F%9B%B0%EF%B8%8F+Building+on+Ethereum;%F0%9F%90%8D+Smart+Contracts+%2B+Python;%F0%9F%8C%8D+Open+Source+Contributor;%E2%9A%A1+Always+Learning%2C+Always+Shipping" alt="Typing SVG" />
