@@ -82,24 +82,6 @@ I craft secure, transparent blockchain solutions with Python elegance. Always le
 
 <br/>
 
-<!-- Auto-update GitHub Vitals (runs daily at 5 UTC) -->
-<p align="center">
-<a href="https://github.com/rahimira2/.github/actions/update-readme-stats">
-<img src="https://github.com/rahimira2/actions/workflows/update-readme-stats.yml/badge.svg?branch=main&event=schedule" alt="Auto-update GitHub Vitals">
-</a>
-</p>
-
 ---
-
-## 🌐 Connect
-
-<div align="center">
-
-!<img src="https://img.shields.io/badge/Portfolio-30363D?style=for-the-badge&logo=Deployd&logoColor=white" />
-!<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/rahimira2)
-
-</div>
-
-<br/>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=8B5CF6,0EA5E9,60A5FA&height=100&section=footer" />
